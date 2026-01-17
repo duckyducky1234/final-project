@@ -5,7 +5,7 @@ import sys
 from src.preprocessing import preprocess_data
 
 # ============================================================
-# ❌ KHÔNG ĐƯỢC SỬA - DO NOT MODIFY
+# ❌ DO NOT MODIFY
 # These paths are fixed for competition evaluation.
 # The grading server will mount data to these locations.
 # ============================================================
@@ -15,7 +15,7 @@ MODEL_PATH = os.path.join(os.path.dirname(__file__), "saved_models", "model.jobl
 
 
 # ============================================================
-# ❌ KHÔNG ĐƯỢC SỬA - DO NOT MODIFY
+# ❌ DO NOT MODIFY
 # System path validation functions
 # ============================================================
 def validate_paths():
@@ -38,16 +38,16 @@ def get_input_files():
 
 
 # ============================================================
-# ✅ CÓ THỂ SỬA - MODIFIABLE
+# ✅ MODIFIABLE
 # Model loading - Customize based on your model type
 # ============================================================
 def load_model():
     """
     Load the trained model from MODEL_PATH.
     
-    ✅ CÓ THỂ SỬA:
-    - Thay đổi cách load model (joblib, torch, tensorflow, etc.)
-    - Load thêm các artifacts khác (scaler, encoder, etc.)
+    ✅ MODIFIABLE:
+    - Change how to load model (joblib, torch, tensorflow, etc.)
+    - Load additional artifacts (scaler, encoder, etc.)
     - Load ensemble models
     
     Returns:
@@ -68,17 +68,17 @@ def load_model():
 
 
 # ============================================================
-# ✅ CÓ THỂ SỬA - MODIFIABLE
+# ✅ MODIFIABLE
 # Data preprocessing and prediction logic
 # ============================================================
 def preprocess_input(df):
     """
     Preprocess input data before prediction.
     
-    ✅ CÓ THỂ SỬA:
-    - Thay đổi preprocessing logic
-    - Thêm feature engineering
-    - Xử lý missing values theo cách khác
+    ✅ MODIFIABLE:
+    - Change preprocessing logic
+    - Add feature engineering
+    - Handle missing values differently
     
     Args:
         df: Raw input DataFrame
@@ -104,9 +104,9 @@ def make_predictions(model, X):
     """
     Make predictions using the loaded model.
     
-    ✅ CÓ THỂ SỬA:
-    - Thay đổi prediction logic (ensemble, averaging, etc.)
-    - Post-processing predictions
+    ✅ MODIFIABLE:
+    - Change prediction logic (ensemble, averaging, etc.)
+    - Post-process predictions
     - Apply business rules/constraints
     
     Args:
@@ -119,22 +119,22 @@ def make_predictions(model, X):
     print(f"  - Predicting...")
     predictions = model.predict(X)
     
-    # ✅ Có thể thêm post-processing ở đây
-    # Ví dụ: predictions = np.clip(predictions, 0, None)  # Ensure non-negative
+    # ✅ You can add post-processing here
+    # Example: predictions = np.clip(predictions, 0, None)  # Ensure non-negative
     
     return predictions
 
 
 # ============================================================
-# ❌ KHÔNG ĐƯỢC SỬA - DO NOT MODIFY
+# ❌ DO NOT MODIFY
 # Output format must match competition requirements
 # ============================================================
 def save_predictions(predictions, customer_number):
     """
     Save predictions to output file with required format.
     
-    ❌ KHÔNG ĐƯỢC SỬA:
-    - Output format phải là: Customer_number, Avg_Trans_Amount
+    ❌ DO NOT MODIFY:
+    - Output format must be: Customer_number, Avg_Trans_Amount
     - File naming: submission.csv
     """
     result_df = pd.DataFrame()
@@ -152,9 +152,9 @@ def process_single_file(model, filename):
     """
     Process a single input file: load, preprocess, predict, save.
     
-    ⚠️ CÓ THỂ SỬA NHẸ:
-    - Có thể thêm error handling
-    - Có thể thêm logging chi tiết hơn
+    ⚠️ LIGHTLY MODIFIABLE:
+    - Can add error handling
+    - Can add more detailed logging
     """
     file_path = os.path.join(INPUT_PATH, filename)
     try:
@@ -181,7 +181,7 @@ def process_single_file(model, filename):
 
 
 # ============================================================
-# ❌ KHÔNG ĐƯỢC SỬA - DO NOT MODIFY
+# ❌ DO NOT MODIFY
 # Main inference pipeline
 # ============================================================
 def run_inference():
