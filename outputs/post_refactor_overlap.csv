@@ -1,0 +1,10 @@
+prefix,metric,value,count_joint,count_condition
+CurrentAccount,P(avg_outside=1 | min_gt_max=1),0.5142857142857142,864,1680
+CurrentAccount,P(min_gt_max=1 | avg_outside=1),0.3950617283950617,864,2187
+TermDeposit,P(avg_outside=1 | min_gt_max=1),0.11937812326485286,215,1801
+TermDeposit,P(min_gt_max=1 | avg_outside=1),0.48423423423423423,215,444
+Loan,P(avg_outside=1 | min_gt_max=1),0.23529411764705882,356,1513
+Loan,P(min_gt_max=1 | avg_outside=1),0.37122002085505734,356,959
+Tenure,count(tenure_gt_age=1 AND start_age_lt18=1),0.0,0,0
+TermDeposit,P(negative_any=1 | avg_outside=1),0.6463963963963963,287,444
+TermDeposit,P(avg_outside=1 | negative_any=1),0.13117001828153566,287,2188

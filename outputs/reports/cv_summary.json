@@ -1,0 +1,55 @@
+{
+  "timestamp": "2026-01-17T17:10:23.893559",
+  "n_folds": 3,
+  "seed": 42,
+  "n_samples": 42711,
+  "n_features": 121,
+  "n_categorical": 41,
+  "target_transform": "log1p",
+  "overall": {
+    "rmse_log": 0.3551034446039531,
+    "rmse_orig": 1275490.9204697048
+  },
+  "fold_mean": {
+    "rmse_log": 0.35509590789940537,
+    "rmse_orig": 1275483.3783623518
+  },
+  "fold_std": {
+    "rmse_log": 0.0023135606086312137,
+    "rmse_orig": 4386.310752394188
+  },
+  "fold_metrics": [
+    {
+      "fold": 1,
+      "rmse_log": 0.3518489698280579,
+      "rmse_orig": 1269316.112215614,
+      "best_iteration": 521,
+      "n_train": 28474,
+      "n_valid": 14237
+    },
+    {
+      "fold": 2,
+      "rmse_log": 0.35706850285124825,
+      "rmse_orig": 1277989.7729829727,
+      "best_iteration": 259,
+      "n_train": 28474,
+      "n_valid": 14237
+    },
+    {
+      "fold": 3,
+      "rmse_log": 0.3563702510189099,
+      "rmse_orig": 1279144.2498884683,
+      "best_iteration": 377,
+      "n_train": 28474,
+      "n_valid": 14237
+    }
+  ],
+  "variant": "A_no_clip",
+  "holdout": {
+    "holdout_ratio": 0.1,
+    "n_train": 38439,
+    "n_test": 4272,
+    "rmse_log": 0.3425540255572671,
+    "rmse_orig": 1282682.3078447292
+  }
+}

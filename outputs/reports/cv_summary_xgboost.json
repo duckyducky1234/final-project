@@ -1,0 +1,52 @@
+{
+  "model": "XGBoost",
+  "timestamp": "2026-01-17T17:23:31.603779",
+  "n_folds": 5,
+  "seed": 42,
+  "n_samples": 42711,
+  "n_features": 121,
+  "overall": {
+    "rmse_log": 0.358157277803208,
+    "rmse_orig": 1278403.5643133235
+  },
+  "fold_mean": {
+    "rmse_log": 0.3581393484757511,
+    "rmse_orig": 1278339.7229218932
+  },
+  "fold_std": {
+    "rmse_log": 0.00359841801894527,
+    "rmse_orig": 12758.666133206983
+  },
+  "fold_metrics": [
+    {
+      "fold": 1,
+      "rmse_log": 0.3517866400380311,
+      "rmse_orig": 1285799.0593185225,
+      "best_iteration": 145
+    },
+    {
+      "fold": 2,
+      "rmse_log": 0.3598297130088074,
+      "rmse_orig": 1259721.9090352952,
+      "best_iteration": 92
+    },
+    {
+      "fold": 3,
+      "rmse_log": 0.36253711265693406,
+      "rmse_orig": 1285999.3024575536,
+      "best_iteration": 111
+    },
+    {
+      "fold": 4,
+      "rmse_log": 0.3572339742690853,
+      "rmse_orig": 1266919.8360769814,
+      "best_iteration": 144
+    },
+    {
+      "fold": 5,
+      "rmse_log": 0.3593093024058976,
+      "rmse_orig": 1293258.5077211133,
+      "best_iteration": 97
+    }
+  ]
+}

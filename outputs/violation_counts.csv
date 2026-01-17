@@ -1,0 +1,10 @@
+flag,category,count,pct
+flag_CurrentAccount_avg_outside,HARD,2187,5.120460771229894
+flag_TermDeposit_min_gt_max,HARD,1801,4.2167123223525556
+flag_CurrentAccount_min_gt_max,HARD,1680,3.933412938118986
+flag_Loan_min_gt_max,HARD,1513,3.5424129615321576
+flag_Loan_avg_outside,HARD,959,2.245323218842921
+flag_tenure_gt_age,HARD,819,1.9175388073330055
+flag_TermDeposit_avg_outside,HARD,444,1.0395448479314462
+flag_start_age_lt18,SOFT,14493,33.93271054295147
+flag_termdeposit_negative_any,SUSPICIOUS,2188,5.122802088454965

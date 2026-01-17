@@ -1,0 +1,4 @@
+group,min_gt_max_before,min_gt_max_after,avg_outside_before,avg_outside_after,avg_clipped_outside,overlap_before,swap_fixed_pct
+CurrentAccount,1680,0,3003,2187,0,1680,100.0
+TermDeposit,1801,0,2030,444,0,1801,100.0
+Loan,1513,0,2116,959,0,1513,100.0

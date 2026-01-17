@@ -1,0 +1,14 @@
+metric,count,rate_pct
+n_rows,42711,100.0
+flag_CurrentAccount_min_gt_max,1680,3.9334129381189857
+flag_CurrentAccount_avg_outside,2187,5.120460771229894
+flag_CurrentAccount_avg_outside_mild,986,2.3085387839198335
+flag_CurrentAccount_avg_outside_extreme,1201,2.8119219873100607
+flag_TermDeposit_min_gt_max,1801,4.2167123223525556
+flag_TermDeposit_avg_outside,444,1.0395448479314462
+flag_Loan_min_gt_max,1513,3.542412961532158
+flag_Loan_avg_outside,959,2.245323218842921
+flag_tenure_gt_age,0,0.0
+flag_start_age_lt18,2335,5.466975720540376
+start_age_negative,0,0.0
+flag_termdeposit_negative_any,2188,5.122802088454964

@@ -1,0 +1,4 @@
+column,unique_count,min,max,hypothesis,zero_count_pct,zero_count_nonzero_balance_pct
+No_CurrentAccount,4,0,3,"LIKELY PRODUCT COUNT (values in {0,1,2,3})",38.06045281075133,38.06045281075133
+No_TermDeposit,4,0,3,"LIKELY PRODUCT COUNT (values in {0,1,2,3})",37.56877619348645,37.56877619348645
+No_Loan,5,0,4,UNCLEAR,37.226943878626116,37.226943878626116
